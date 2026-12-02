@@ -1,0 +1,10 @@
+# Build outputs
+build/
+*.gba
+*.elf
+*.map
+
+# Local tools and editor files
+.vscode/
+.DS_Store
+*.swp
